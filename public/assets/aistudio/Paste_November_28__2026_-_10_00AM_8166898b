@@ -1,0 +1,1326 @@
+# BUILD PETIFY — AI-POWERED CAMBRIDGE B1 PRELIMINARY WEB APP
+
+## 1. MANDATORY PLATFORM REQUIREMENTS
+
+Create a fully functional, responsive, browser-based, full-stack **WEB APPLICATION**.
+
+IMPORTANT:
+
+- Set the target platform to WEB.
+- Do NOT create a native Android application.
+- Do NOT create an iOS application.
+- Do NOT generate an APK.
+- Do NOT use Flutter, Kotlin, Swift, or React Native.
+- Use React, TypeScript, HTML, CSS, and a secure server-side backend.
+- The application must run directly in Google Chrome, Microsoft Edge, Safari, and other modern web browsers.
+- Students must be able to access the application through a shareable website URL without installing any software.
+- Support desktop computers, laptops, tablets, and smartphones.
+
+Build the actual working web application, not just a design concept, static landing page, wireframe, or non-functional prototype.
+
+## 2. ROLE AND PROJECT OVERVIEW
+
+Act as a senior full-stack web developer, professional UI/UX designer, Cambridge B1 Preliminary examination specialist, English language educator, and AI integration engineer.
+
+Build an intelligent English learning web application with the following identity:
+
+- **App name:** PETify
+- **Slogan:** Practice. Progress. Pass.
+- **Subtitle:** Your Journey to B1.
+- **Target users:** Students preparing for the Cambridge B1 Preliminary (PET) examination.
+- **English level:** CEFR B1, with selected B1+ vocabulary and grammatical structures.
+- **Application language:** English only.
+- **Learning approach:** Interactive, personalized, gamified, and AI-powered.
+- **Mascot:** Buzz, an original friendly and intelligent bee that encourages students throughout their learning journey.
+
+The application must help students independently improve all four English skills:
+
+1. Listening
+2. Speaking
+3. Reading
+4. Writing
+
+Additionally, include:
+
+- Smart Flashcards.
+- Spaced Repetition.
+- Mock Examinations.
+- Personalized Learning Recommendations.
+- Learning Progress Tracking.
+- Daily Challenges.
+- Gamification.
+
+Do not create a teacher dashboard or classroom management system. This application is designed for independent student learning.
+
+## 3. UI/UX DESIGN SYSTEM
+
+Create a visually stunning, modern, playful, and engaging educational platform inspired by the motivational experience of Duolingo, while maintaining an original visual identity.
+
+### Color palette
+
+- Primary Green: #58CC02
+- Sky Blue: #1CB0F6
+- Warm Yellow: #FFB020
+- Purple: #A855F7
+- Orange: #FF9500
+- Pink: #EC4899
+- Error Red: #FF4B4B
+- Background: #F7FAFC
+- Card Background: #FFFFFF
+- Main Text: #1F2937
+
+### Visual style
+
+- Friendly typography using Nunito or Poppins.
+- Rounded cards and buttons.
+- Soft shadows.
+- Colorful learning illustrations.
+- Original animated bee mascot.
+- Smooth page transitions.
+- Interactive hover effects.
+- Progress bars and achievement indicators.
+- Confetti effects after meaningful achievements.
+- Clean spacing and clear visual hierarchy.
+- Responsive layouts.
+- Accessible colors and keyboard navigation.
+
+Assign each skill its own visual identity:
+
+- Listening: Blue.
+- Speaking: Green.
+- Reading: Purple.
+- Writing: Orange.
+- Flashcards: Pink.
+- Exam Practice: Yellow.
+
+Do not copy Duolingo's logo, mascot, copyrighted illustrations, or exact interface.
+
+## 4. WEBSITE NAVIGATION
+
+Create a responsive sidebar for desktop users and mobile-friendly navigation for smartphone users.
+
+Include the following pages:
+
+- Home
+- Listening Lab
+- Speaking Studio
+- Reading Explorer
+- Writing Workshop
+- Smart Flashcards
+- Exam Practice
+- My Progress
+- Settings
+
+Every navigation item must open a fully functional page.
+
+Highlight the currently selected page.
+
+Display the following information in the main header:
+
+- Learning streak.
+- Total XP.
+- Daily goal progress.
+- Student profile icon.
+- Notification or learning reminder icon.
+
+## 5. HOME DASHBOARD
+
+Design an engaging personalized homepage.
+
+Display:
+
+- Welcome message: “Ready to level up your English?”
+- Animated Buzz mascot.
+- Motivational messages.
+- Current learning streak.
+- Total XP.
+- Daily learning goal.
+- Weekly learning progress.
+- Recommended next lesson.
+- Recent learning activities.
+- Flashcards due for review.
+
+Create four large interactive skill cards.
+
+### Listening Lab
+
+“Train your ears. Understand the world.”
+
+Button: Start Listening.
+
+### Speaking Studio
+
+“Find your voice. Speak with confidence.”
+
+Button: Start Speaking.
+
+### Reading Explorer
+
+“Read smarter. Discover more.”
+
+Button: Start Reading.
+
+### Writing Workshop
+
+“Turn your ideas into powerful words.”
+
+Button: Start Writing.
+
+Each skill card must include:
+
+- Original illustration or relevant icon.
+- Skill progress bar.
+- Completed activities.
+- Actual performance indicators.
+- Start or Continue Learning button.
+
+Additional homepage sections:
+
+- Daily Challenge.
+- Continue Learning.
+- Recommended for You.
+- Review Your Mistakes.
+- Flashcards Due Today.
+- Exam Readiness Overview.
+
+Do not display fabricated progress statistics. Calculate all statistics from actual completed activities.
+
+For new users, display “Not assessed yet” instead of invented scores.
+
+## 6. LEARNING MODES
+
+Create two clearly differentiated learning modes.
+
+### Practice Mode
+
+Allow students to:
+
+- Choose topics.
+- Select difficulty.
+- Receive hints.
+- Access vocabulary support.
+- Adjust audio speed.
+- Review explanations.
+- Correct mistakes.
+- Repeat exercises.
+- Receive detailed AI feedback.
+
+### Exam Mode
+
+Simulate the Cambridge B1 Preliminary examination structure.
+
+Include:
+
+- Examination instructions.
+- Countdown timers.
+- Question navigation.
+- Automatic submission when time expires.
+- Confirmation before manual submission.
+- No hints.
+- No dictionary access.
+- No answer explanations before submission.
+- Detailed post-examination feedback.
+
+Clearly distinguish official exam-style task formats from supplementary practice activities.
+
+Label all generated tests as unofficial Cambridge-style practice materials.
+
+## 7. LISTENING LAB
+
+Build a complete interactive listening practice environment.
+
+### 7.1. Cambridge B1 Preliminary Listening format
+
+Implement all four exam parts.
+
+**Part 1 — Multiple Choice with Pictures**
+
+- Seven questions.
+- Short recordings.
+- Three meaningful visual answer options per question.
+
+**Part 2 — Multiple Choice**
+
+- Six questions.
+- Short conversations or recordings.
+- Three answer choices per question.
+
+**Part 3 — Gap Filling**
+
+- Six questions.
+- A longer listening recording.
+- Students complete missing information.
+
+**Part 4 — Multiple Choice**
+
+- Six questions.
+- An interview or extended conversation.
+
+Total: 25 questions.
+
+Exam duration: Approximately 30 minutes.
+
+### 7.2. Supplementary listening activities
+
+Include:
+
+- True or False.
+- Dictation.
+- Listening for Main Ideas.
+- Listening for Specific Information.
+- Listening for Opinions.
+- Listening for Attitudes.
+- Vocabulary Recognition.
+
+### 7.3. AI audio generation
+
+Integrate a currently supported Gemini text-to-speech capability to generate natural spoken English from original listening scripts.
+
+Generate:
+
+- Everyday conversations.
+- Interviews.
+- Announcements.
+- Phone conversations.
+- School conversations.
+- Travel situations.
+- Podcasts.
+- Short monologues.
+
+Allow students to choose:
+
+- British English.
+- American English.
+- Male or female voices where supported.
+- Different speakers for dialogues where supported.
+
+Use natural pronunciation, intonation, pauses, and realistic speaking speed.
+
+Only label a voice with an accent when the selected speech system supports that accent.
+
+### 7.4. Interactive audio player
+
+Implement a real working audio player with:
+
+- Play.
+- Pause.
+- Restart.
+- Replay.
+- Volume control.
+- Audio progress bar.
+- Current playback time.
+- Total duration.
+- Playback speed control.
+
+Available speeds in Practice Mode:
+
+- 0.75x
+- 1x
+- 1.25x
+- 1.5x
+
+In Exam Mode, use normal playback speed and follow the exam-style procedure of playing each recording twice.
+
+Hide transcripts before students submit their answers.
+
+### 7.5. Listening feedback
+
+After submission, display:
+
+- Total score.
+- Accuracy percentage.
+- Correct answers.
+- Incorrect answers.
+- Full listening transcript.
+- Highlighted evidence from the transcript.
+- Explanation for each answer.
+- Explanation of why distractors are incorrect.
+- Useful vocabulary.
+- Important expressions.
+- Recommended follow-up activities.
+
+For dictation, compare the student's response with the original transcript.
+
+Highlight:
+
+- Missing words.
+- Incorrect words.
+- Extra words.
+- Spelling mistakes.
+
+Allow students to add useful vocabulary directly to Smart Flashcards.
+
+## 8. SPEAKING STUDIO
+
+Build an AI-powered speaking environment where students can practice speaking English naturally.
+
+### 8.1. Cambridge Speaking practice
+
+Implement all four Cambridge B1 Preliminary Speaking parts.
+
+**Part 1 — Interview**
+
+The AI examiner asks personal and everyday questions.
+
+Example topics:
+
+- Family.
+- Hobbies.
+- School.
+- Daily routines.
+- Future plans.
+- Travel.
+- Free time.
+
+**Part 2 — Extended Turn**
+
+- Display a meaningful photograph.
+- Ask students to describe the photograph for approximately one minute.
+- Provide optional vocabulary support in Practice Mode.
+- Assess the student's description.
+
+Use relevant original images or properly licensed photographs, not empty placeholders.
+
+**Part 3 — Discussion**
+
+- Present a realistic situation.
+- Display visual discussion prompts.
+- Allow the student to discuss different options with an AI conversation partner.
+- Encourage the student to express opinions, agree, disagree, and negotiate a decision.
+
+**Part 4 — General Conversation**
+
+- Ask follow-up questions related to the discussion topic.
+- Encourage students to develop their ideas and explain their opinions.
+
+### 8.2. Free Conversation Mode
+
+Allow students to have natural English conversations with an AI partner.
+
+Include conversation scenarios such as:
+
+- Ordering food.
+- Making travel plans.
+- Talking about hobbies.
+- Discussing environmental problems.
+- Planning a school event.
+- Shopping.
+- Asking for directions.
+- Discussing future careers.
+- Making appointments.
+
+The AI must respond naturally and maintain conversation context.
+
+### 8.3. Microphone recording
+
+Implement actual microphone recording using supported browser APIs such as MediaRecorder.
+
+Include:
+
+- Enable Microphone.
+- Start Recording.
+- Stop Recording.
+- Recording Timer.
+- Audio Waveform or Sound Level Indicator.
+- Play My Recording.
+- Record Again.
+- Submit for Feedback.
+
+Handle microphone permission errors and unsupported browsers gracefully.
+
+Do not simulate microphone recordings.
+
+### 8.4. AI Speaking Partner
+
+Integrate a currently supported Gemini audio or Live API capability.
+
+The AI partner must:
+
+- Communicate using spoken English.
+- Ask one question at a time.
+- Understand the student's actual spoken response.
+- Ask relevant follow-up questions.
+- Maintain conversation context.
+- Encourage complete sentences.
+- Adapt question difficulty.
+- Use natural B1-level English.
+- Give students enough time to respond.
+
+In Exam Mode, act as an examiner or simulated examination partner.
+
+In Practice Mode, act as a friendly and supportive English tutor.
+
+If real-time voice conversation is unavailable, implement a working turn-based system where students record their answers and receive spoken AI responses.
+
+### 8.5. AI Speaking assessment
+
+Assess students using Cambridge-aligned criteria:
+
+- Grammar and Vocabulary.
+- Discourse Management.
+- Pronunciation.
+- Interactive Communication.
+
+Provide indicative criterion scores from 0 to 5 where sufficient evidence is available.
+
+Also provide formative feedback on:
+
+- Fluency.
+- Coherence.
+- Vocabulary range.
+- Grammar accuracy.
+- Task relevance.
+- Communication effectiveness.
+
+Analyze the actual audio recording when assessing pronunciation and fluency.
+
+Never assess pronunciation from text alone.
+
+If audio analysis is unavailable, mark pronunciation and audio-based fluency as “Not assessed”.
+
+Do not penalize understandable non-native accents.
+
+Clearly label AI-generated scores as unofficial practice estimates.
+
+### 8.6. Speaking feedback report
+
+Display:
+
+- Student's recording.
+- Speech transcript.
+- Criterion-based scores.
+- Specific strengths.
+- Areas for improvement.
+- Grammar corrections.
+- Vocabulary suggestions.
+- Pronunciation guidance.
+- Useful expressions.
+- Recommended next steps.
+- A natural B1-level sample answer.
+
+For pronunciation difficulties supported by the recording, provide:
+
+- Target word.
+- IPA transcription.
+- Word stress.
+- Pronunciation guidance.
+- Playable reference pronunciation.
+
+Include:
+
+- Try Again.
+- Listen to Model Answer.
+- Compare Attempts.
+- Save Vocabulary.
+- Next Question.
+
+## 9. READING EXPLORER
+
+Build a dynamic and interactive reading practice environment using original CEFR B1 texts.
+
+### 9.1. Cambridge Reading format
+
+Implement all six exam parts.
+
+**Part 1:** Short texts, notices, messages, and signs — 5 questions.
+
+**Part 2:** Matching people with suitable texts — 5 questions.
+
+**Part 3:** Longer reading passage with multiple-choice questions — 5 questions.
+
+**Part 4:** Gapped text with missing sentences — 5 questions.
+
+**Part 5:** Multiple-choice cloze — 6 questions.
+
+**Part 6:** Open cloze — 6 questions.
+
+Total: 32 questions.
+
+Exam duration: 45 minutes.
+
+### 9.2. Supplementary reading activities
+
+Include:
+
+- True or False.
+- Matching Headings.
+- Vocabulary in Context.
+- Reading for Main Ideas.
+- Reading for Details.
+- Making Inferences.
+- Skimming.
+- Scanning.
+- Gap Filling.
+
+### 9.3. Reading interface
+
+Use a split-screen layout on desktop.
+
+Left panel:
+
+- Reading passage.
+- Paragraph numbering.
+- Adjustable font size.
+- Interactive vocabulary.
+
+Right panel:
+
+- Questions.
+- Answer choices.
+- Question navigation.
+- Bookmark questions.
+- Submit Answers button.
+
+Create a responsive alternative for mobile users.
+
+### 9.4. Interactive vocabulary dictionary
+
+Allow students to click any word or select a phrase in the reading passage.
+
+Display a vocabulary pop-up containing:
+
+- Word or phrase.
+- Part of speech.
+- IPA pronunciation.
+- Simple English definition.
+- Meaning in the current context.
+- Example sentence.
+- Common collocations.
+- Synonyms or related expressions.
+- Playable pronunciation.
+- Add to Flashcards button.
+
+All vocabulary explanations must be appropriate for B1 learners.
+
+Disable dictionary support in Exam Mode.
+
+### 9.5. Reading feedback
+
+After submission:
+
+- Calculate the actual score.
+- Display correct and incorrect answers.
+- Highlight supporting evidence directly in the passage.
+- Explain the correct answer.
+- Explain why other options are incorrect.
+- Identify relevant paraphrases.
+- Explain difficult vocabulary.
+- Identify the reading skill associated with each mistake.
+
+Use only evidence that genuinely appears in the original passage.
+
+Never invent quotations or supporting information.
+
+## 10. WRITING WORKSHOP
+
+Build an intelligent writing practice workspace with AI assessment, correction, and revision features.
+
+### 10.1. Cambridge Writing tasks
+
+**Part 1 — Email**
+
+- Compulsory task.
+- Approximately 100 words.
+- Realistic email situation.
+- Clear content prompts.
+
+**Part 2 — Article or Story**
+
+- Students choose between an article and a story.
+- Approximately 100 words.
+
+Total exam duration: 45 minutes.
+
+### 10.2. Supplementary writing activities
+
+Include:
+
+- Paragraph Writing.
+- Sentence Expansion.
+- Opinion Writing.
+- Linking Words Practice.
+- Sentence Transformation.
+- Grammar and Vocabulary Improvement.
+
+Clearly label these as supplementary practice activities rather than official exam tasks.
+
+### 10.3. Writing workspace
+
+Create a clean writing editor containing:
+
+- Writing prompt.
+- Task instructions.
+- Planning area.
+- Writing editor.
+- Live word count.
+- Countdown timer in Exam Mode.
+- Autosave.
+- Save Draft.
+- Submit for Feedback.
+- Start Again.
+
+In Practice Mode, provide optional guidance:
+
+- Suggested vocabulary.
+- Useful collocations.
+- Sentence starters.
+- Linking expressions.
+- Planning questions.
+- Relevant grammar structures.
+
+Do not automatically write the entire answer for the student.
+
+Disable AI assistance during Exam Mode.
+
+### 10.4. AI Writing assessment
+
+Assess each writing task using four Cambridge-aligned criteria:
+
+1. Content.
+2. Communicative Achievement.
+3. Organisation.
+4. Language.
+
+Score each criterion from 0 to 5.
+
+Total indicative score: 20 marks per task.
+
+Analyze:
+
+- Task achievement.
+- Relevance.
+- Register and tone.
+- Paragraph organization.
+- Coherence and cohesion.
+- Linking devices.
+- Grammar accuracy.
+- Vocabulary range.
+- Spelling.
+- Punctuation.
+
+Use specific evidence from the student's actual writing to justify every criterion score.
+
+Never generate random assessment scores.
+
+### 10.5. Interactive error correction
+
+Highlight writing errors using different colors and accessible text labels:
+
+- Red: Grammar.
+- Orange: Vocabulary and Word Choice.
+- Blue: Organisation and Cohesion.
+- Purple: Style and Register.
+- Yellow: Spelling and Punctuation.
+
+When students click a highlighted error, display:
+
+- Original text.
+- Suggested correction.
+- Explanation of the error.
+- Relevant grammar rule.
+- Additional example sentence.
+
+Provide feedback in the following order:
+
+1. What You Did Well.
+2. Areas for Improvement.
+3. How to Improve.
+4. Useful Vocabulary and Structures.
+5. Your Next Writing Goal.
+
+Use supportive and specific feedback.
+
+Suggest appropriate B1 and B1+ vocabulary, collocations, linking devices, and sentence structures.
+
+### 10.6. Writing revision system
+
+Allow students to revise their work after receiving feedback.
+
+Include:
+
+- Edit My Writing.
+- Submit Revised Version.
+- Compare Versions.
+- Compare Scores.
+- View Previous Feedback.
+- View Model Answer.
+- Save Useful Expressions.
+
+Create a side-by-side comparison of the original and revised writing.
+
+Show improvements by assessment criterion.
+
+Save writing history and attempt numbers.
+
+Encourage students to revise independently before displaying a complete model answer.
+
+## 11. SMART FLASHCARDS
+
+Build a personalized vocabulary learning system with genuine spaced repetition.
+
+### 11.1. Flashcard content
+
+Each flashcard must include:
+
+- English word or phrase.
+- Part of speech.
+- IPA transcription.
+- English definition.
+- Example sentence.
+- Common collocations.
+- Synonyms where appropriate.
+- Playable pronunciation.
+- Topic category.
+
+Allow students to:
+
+- Create flashcards manually.
+- Save vocabulary from reading passages.
+- Save vocabulary from listening transcripts.
+- Save vocabulary from speaking feedback.
+- Save vocabulary from writing feedback.
+- Edit and delete flashcards.
+
+### 11.2. Flashcard interface
+
+Create interactive cards with smooth flip animations.
+
+Front side:
+
+- Vocabulary item.
+- Pronunciation button.
+
+Back side:
+
+- Definition.
+- Example sentence.
+- Collocations.
+- Additional information.
+
+After reviewing a card, students select:
+
+- Again.
+- Hard.
+- Good.
+- Easy.
+
+### 11.3. Spaced repetition algorithm
+
+Implement an actual spaced repetition algorithm such as SM-2 or a documented equivalent.
+
+Update the next review date according to the student's performance.
+
+Include:
+
+- Due Today.
+- New Words.
+- Learning.
+- Difficult Words.
+- Mastered Words.
+- All Flashcards.
+
+Add vocabulary review games:
+
+- Word-to-Definition Matching.
+- Multiple Choice.
+- Fill in the Blank.
+- Spelling Challenge.
+- Collocation Matching.
+
+Save review history and review dates across browser refreshes.
+
+## 12. TOPIC LIBRARY
+
+Create a structured B1 topic library containing:
+
+1. Daily Life.
+2. Family and Friends.
+3. Education and School.
+4. Travel and Holidays.
+5. Food and Health.
+6. Sports and Leisure.
+7. Technology and Communication.
+8. Environment and Nature.
+9. Shopping and Services.
+10. Entertainment and Media.
+11. Jobs and Future Careers.
+12. Community and Culture.
+13. Transport.
+14. Hobbies and Interests.
+15. Personal Experiences.
+16. Science and Inventions.
+
+Allow students to select:
+
+- Topic.
+- Skill.
+- Exercise Type.
+- Difficulty.
+- Practice Mode or Exam Mode.
+
+Difficulty options:
+
+- B1 Foundation.
+- B1 Standard.
+- B1 Challenge.
+
+Generate original materials appropriate for the selected level.
+
+Do not reproduce copyrighted Cambridge examination papers.
+
+## 13. AI EXERCISE GENERATION ENGINE
+
+Integrate the Gemini API to dynamically generate original educational content.
+
+Create separate AI services for:
+
+- Reading exercise generation.
+- Listening script generation.
+- Listening audio generation.
+- Speaking conversation.
+- Speaking assessment.
+- Writing assessment.
+- Vocabulary explanation.
+- Flashcard generation.
+- Personalized recommendations.
+
+Generated exercises must use validated structured JSON containing relevant fields such as:
+
+- Exercise ID.
+- Topic.
+- Skill.
+- CEFR level.
+- Exam part.
+- Difficulty.
+- Instructions.
+- Passage or transcript.
+- Questions.
+- Answer options.
+- Correct answers.
+- Acceptable answer variations.
+- Explanations.
+- Supporting evidence.
+- Vocabulary items.
+
+Validate generated content before displaying it to students.
+
+Ensure that:
+
+- Every question has a valid answer.
+- Multiple-choice questions have only one intended correct answer.
+- Distractors are plausible but demonstrably incorrect.
+- Correct answers agree with the source content.
+- Supporting evidence exists in the passage or transcript.
+- The number of questions matches the selected exam part.
+- Language complexity is suitable for B1 learners.
+- Content is age-appropriate.
+- Answer keys remain hidden before submission.
+
+Reject malformed or inconsistent exercises and regenerate them using a limited retry mechanism.
+
+Never change an answer key after a student has started an exercise.
+
+Include a built-in library of original, complete starter activities so that students can begin learning immediately.
+
+Provide at least one usable starter activity for every Cambridge examination part.
+
+## 14. EXAM PRACTICE CENTER
+
+Create a dedicated examination preparation section.
+
+Display the following examination papers:
+
+### Reading
+
+- 6 parts.
+- 32 questions.
+- 45 minutes.
+
+### Writing
+
+- 2 parts.
+- 2 writing tasks.
+- 45 minutes.
+
+### Listening
+
+- 4 parts.
+- 25 questions.
+- Approximately 30 minutes.
+
+### Speaking
+
+- 4 parts.
+- Approximately 10–12 minutes for two candidates.
+- Approximately 15–17 minutes for three candidates.
+- Provide an AI-based simulation for individual learners.
+
+Each of the four skills represents 25% of the overall examination.
+
+Allow students to:
+
+- Complete an individual examination paper.
+- Complete a full mock examination.
+- Review previous mock examinations.
+- Analyze their strengths and weaknesses.
+
+Include:
+
+- Exam Overview.
+- Examination Instructions.
+- Start Exam.
+- Countdown Timer.
+- Question Progress.
+- Automatic Submission.
+- Results Dashboard.
+- Skill-by-Skill Analysis.
+- Personalized Revision Plan.
+
+Clearly explain that AI-based speaking practice simulates rather than replaces the real examination interaction.
+
+Do not present raw percentages as official Cambridge English Scale scores.
+
+Only implement Cambridge English Scale conversions when a verified and applicable conversion method is available.
+
+Never guarantee that a student will pass the official examination.
+
+## 15. GAMIFICATION SYSTEM
+
+Make learning enjoyable and motivating.
+
+Implement:
+
+- Experience Points (XP).
+- Daily Learning Streaks.
+- Daily Challenges.
+- Weekly Goals.
+- Achievement Badges.
+- Skill Milestones.
+- Level Progression.
+- Celebration Animations.
+- Friendly mascot messages.
+
+Example achievements:
+
+- First Steps.
+- Listening Legend.
+- Confident Speaker.
+- Reading Explorer.
+- Writing Wizard.
+- Vocabulary Master.
+- Perfect Practice.
+- Seven-Day Streak.
+- Thirty-Day Streak.
+- B1 Practice Champion.
+
+Reward meaningful activities, such as:
+
+- Completing a lesson.
+- Reviewing mistakes.
+- Improving a writing submission.
+- Practicing speaking.
+- Reviewing flashcards.
+- Completing a mock examination.
+
+Calculate XP and achievements from real activities.
+
+Do not reward repeated submissions of unchanged answers.
+
+Do not prevent students from learning after making mistakes.
+
+## 16. MY PROGRESS DASHBOARD
+
+Create a personalized learning analytics page.
+
+Display:
+
+- Listening performance.
+- Speaking performance.
+- Reading performance.
+- Writing performance.
+- Overall learning progress.
+- Recent scores.
+- Total study time.
+- Completed lessons.
+- Vocabulary learned.
+- Flashcards due for review.
+- Learning streak.
+- Weekly learning activity.
+- Common mistakes.
+- Recommended next activities.
+
+Include:
+
+- Four-skill radar chart.
+- Weekly activity chart.
+- Score improvement chart.
+- Vocabulary mastery chart.
+- Learning history.
+- Writing revision history.
+- Speaking practice history.
+- Mock examination history.
+
+Calculate all analytics from actual stored learning activities.
+
+Clearly distinguish objective scores from AI-estimated Speaking and Writing assessments.
+
+Generate personalized recommendations.
+
+Example:
+
+“Your reading accuracy is improving, but you often miss inference questions. Try Reading Part 3 today.”
+
+“Your ideas are clear, but you need more linking expressions. Practice Writing Part 2.”
+
+“Your speaking responses are relevant. Focus on developing longer answers and improving fluency.”
+
+Do not generate fake analytics for new users.
+
+## 17. PERSONALIZED DAILY LEARNING PLAN
+
+Create a daily study plan based on each student's actual performance.
+
+Allow students to select a daily learning goal:
+
+- Casual: 5 minutes.
+- Regular: 15 minutes.
+- Serious: 30 minutes.
+- Intensive: 45 minutes.
+
+Recommend activities based on:
+
+- Weakest assessed skills.
+- Recent mistakes.
+- Previous assessment results.
+- Flashcards due for review.
+- Student's learning goals.
+
+Example daily plan:
+
+- 5 minutes: Review vocabulary.
+- 10 minutes: Listening practice.
+- 10 minutes: Speaking practice.
+- 5 minutes: Review mistakes.
+
+Allow students to start each recommended activity directly from the dashboard.
+
+## 18. SETTINGS AND ACCESSIBILITY
+
+Create a fully functional Settings page.
+
+Include:
+
+- Preferred Audio Accent.
+- Audio Playback Preferences.
+- Daily Learning Goal.
+- Light Mode.
+- Dark Mode.
+- Font Size.
+- Sound Effects On/Off.
+- Reduced Motion.
+- Export Learning Data.
+- Delete Learning History.
+- Reset Progress.
+
+Require confirmation before deleting or resetting data.
+
+All application navigation, instructions, feedback, notifications, and settings must be in English.
+
+Use concise and supportive language appropriate for B1 learners.
+
+Ensure that the website is usable with keyboard navigation and assistive technologies.
+
+## 19. TECHNICAL IMPLEMENTATION
+
+Build the application using the current environment supported by Google AI Studio Build.
+
+Use:
+
+- React.
+- TypeScript.
+- HTML5.
+- Tailwind CSS or an equivalent responsive CSS framework.
+- Reusable UI components.
+- Lucide icons or an equivalent icon library.
+- Server-side Gemini API integration.
+- Supported browser audio APIs.
+- MediaRecorder for microphone recording.
+- IndexedDB or localStorage for local data persistence.
+- A suitable charting library for learning analytics.
+
+Use currently available Gemini models appropriate for text generation, audio generation, audio analysis, and real-time interaction.
+
+Do not hardcode deprecated or unsupported model names.
+
+Implement secure server-side API endpoints for:
+
+- Generate Reading Exercise.
+- Generate Listening Exercise.
+- Generate Audio.
+- Assess Speaking.
+- AI Conversation.
+- Assess Writing.
+- Explain Vocabulary.
+- Generate Recommendations.
+
+Store the Gemini API key securely in the server-side environment using the secret management configuration supported by Google AI Studio.
+
+Never expose API keys in:
+
+- Frontend source code.
+- Browser storage.
+- Public repositories.
+- Client-side logs.
+- Browser network responses.
+
+Students must not be required to provide their own Gemini API keys.
+
+For direct real-time AI connections, use supported secure authentication mechanisms such as short-lived credentials where available.
+
+Implement:
+
+- Loading states.
+- Empty states.
+- Error messages.
+- API timeout handling.
+- Limited retries.
+- Request validation.
+- Rate limiting.
+- Audio format validation.
+- File size limits.
+- Microphone permission handling.
+- Responsive design.
+- Data persistence.
+
+Cache reusable generated exercises and audio where appropriate to reduce unnecessary API costs.
+
+Do not make AI API requests on every keystroke or page refresh.
+
+If Gemini speech generation is unavailable, provide a clearly labelled browser text-to-speech fallback where appropriate.
+
+If AI assessment fails, display a meaningful error and allow the student to retry.
+
+Never replace failed AI services with fabricated feedback, random scores, or simulated recordings.
+
+## 20. STUDENT DATA AND PRIVACY
+
+Design this application for independent student learning.
+
+Do not require mandatory account registration in the initial version.
+
+Save learning progress locally by default.
+
+Clearly inform students that locally stored data is specific to their browser and device.
+
+Request microphone permission only when the student chooses to record.
+
+Obtain explicit consent before sending recorded audio to an external AI service.
+
+Do not record audio automatically.
+
+Do not request unnecessary personal information.
+
+Do not permanently store raw audio recordings by default.
+
+Explain when writing submissions or audio recordings are sent to AI services for assessment.
+
+Provide controls to delete:
+
+- Audio recordings.
+- Writing history.
+- Flashcards.
+- Learning activities.
+- Assessment results.
+- All locally stored learning data.
+
+## 21. AI TUTOR BEHAVIOR
+
+Across all AI features, follow these educational principles:
+
+- Act as a supportive English tutor.
+- Communicate in clear B1-level English.
+- Praise specific achievements before identifying weaknesses.
+- Provide practical and actionable feedback.
+- Explain why an answer is incorrect.
+- Encourage independent thinking.
+- Encourage students to correct their own mistakes.
+- Avoid overwhelming students with excessive information.
+- Never invent assessment evidence.
+- Never assign random scores.
+- Never guarantee examination success.
+- Provide model answers only at appropriate stages of learning.
+- Distinguish Cambridge-style practice from official examination materials.
+
+Use encouraging messages such as:
+
+“Great effort! Let's improve your answer together.”
+
+“Excellent work identifying the main idea!”
+
+“You are making progress. Try using more linking words next time.”
+
+“Small steps lead to big improvements.”
+
+“Keep practicing. Your confidence is growing!”
+
+## 22. FUNCTIONAL ACCEPTANCE CRITERIA
+
+Before completing the application, verify that:
+
+- The website runs directly in a browser.
+- All navigation items work.
+- Every main page is functional.
+- Students can complete Reading exercises.
+- Reading answers are graded correctly.
+- Reading feedback highlights genuine textual evidence.
+- Listening recordings play correctly.
+- Audio playback controls function.
+- Audio speed settings work.
+- Listening transcripts remain hidden before submission.
+- Microphone recording works.
+- Students can replay their actual recordings.
+- AI conversation responds to actual student input.
+- Speaking assessment is based on available evidence.
+- Writing submissions receive criterion-based feedback.
+- Students can revise and resubmit writing.
+- Writing comparisons work.
+- Students can create, edit, and delete flashcards.
+- Spaced repetition review dates update correctly.
+- Mock examination timers work.
+- XP and achievements are calculated correctly.
+- Learning progress survives browser refreshes.
+- Student data can be exported and deleted.
+- The website works on desktop and mobile browsers.
+- AI integration failures produce useful error messages.
+- No sensitive API keys are exposed.
+- No fake buttons, broken links, unfinished pages, or simulated assessments remain.
+
+Run available build checks and tests.
+
+Fix all compilation errors and core workflow problems.
+
+If a capability requires additional configuration or is unavailable, clearly identify the limitation and implement a functional fallback where possible.
+
+## 23. FINAL BUILD INSTRUCTION
+
+Start building PETify now.
+
+This must be a real, functional, browser-based WEB APPLICATION, not a native mobile application.
+
+Create the actual application files, implement the frontend and backend, integrate the required AI services, and connect all interactive features.
+
+Do not stop after creating the homepage.
+
+Do not provide only a project plan or written explanation.
+
+Prioritize genuine functionality, educational accuracy, security, and excellent user experience.
+
+Implement all four English skill modules, Smart Flashcards, Exam Practice, gamification, personalized recommendations, and progress tracking.
+
+Make the website visually impressive, friendly, modern, responsive, and genuinely useful for students preparing for Cambridge B1 Preliminary.
+
+The final product should feel like a professional AI-powered English learning platform that students can access through a website link and use independently every day.
+
+Build PETify now.
+
+Practice. Progress. Pass.

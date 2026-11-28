@@ -1,0 +1,6 @@
+{
+  "name": "PETify — Cambridge B1 Preliminary Prep",
+  "description": "Practice. Progress. Pass. Your Journey to B1 — an AI-powered Cambridge B1 Preliminary web app for Listening, Speaking, Reading, Writing, Smart Flashcards, and Mock Exams.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
